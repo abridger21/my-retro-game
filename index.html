@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Squeegee Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="score-board">
+            <span>Score: <span id="score">0</span></span>
+        </div>
+        <canvas id="gameCanvas" width="600" height="600"></canvas>
+        <div id="startScreen" class="screen">
+            <h1>SQUEEGEE</h1>
+            <p>Use arrow keys to move!</p>
+            <p class="high-score-display">High Score: <span id="highScoreStart">0</span></p>
+            <div class="level-select">
+                <h3>Select Level:</h3>
+                <button class="level-btn active" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="expert">Expert</button>
+            </div>
+            <p class="start-hint">Press any arrow key to start</p>
+        </div>
+        <div id="gameOverScreen" class="screen hidden">
+            <h1>GAME OVER</h1>
+            <p id="newHighScoreMessage" class="new-high-score hidden">🎉 NEW HIGH SCORE! 🎉</p>
+            <p>Final Score: <span id="finalScore">0</span></p>
+            <p>High Score: <span id="highScoreGameOver">0</span></p>
+            <p class="restart-hint">Press any arrow key to restart</p>
+        </div>
+        <button id="historyToggleBtn" class="history-toggle-btn">📊 Game History</button>
+        <div id="gameHistoryView" class="game-history-view hidden">
+            <div class="history-header">
+                <h2>Game History</h2>
+                <button id="historyCloseBtn" class="history-close-btn">✕</button>
+            </div>
+            <div id="gameHistoryList" class="history-list">
+                <!-- History items will be rendered here -->
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

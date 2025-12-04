@@ -1,0 +1,16 @@
+I want to build a game called "Squeegee". Please create a basic working version with:
+- HTML5 canvas for rendering
+- Kiro-logo.png should be used as a character
+- A Kiro character (kiro-logo.png) with movement controls (arrow keys) that moves at controlled speed (8 frames between moves)
+- The Kiro character leaves a trail behind it that is the same height as the Kiro character
+- If the player moves the Kiro character to collide with its tail, the game is over
+- 1 point is scored every time Kiro changes direction
+- Basic collision detection for Kiro colliding with its tail
+- A score counter showing the points earned
+- Proper game state management with 'start', 'playing’, and ‘gameOver' states
+- Start screen that shows 'Use arrow keys to move! Press any arrow key to start'
+- Start screen allows user to select a level: ‘beginner’, ‘intermediate’, and ‘expert’
+- When the game begins, Kiro should move appropriately based on the level selected, with ‘beginner’ being slowest and ‘expert’ being fastest
+- Game begins when any arrow key is pressed- Game over and restart functionality
+- Proper movement timing so characters don't fly around at jet speed
+Make sure movement is grid-based and feels smooth.  Keep it simple and playable. Use vanilla JavaScript and make it work in a browser."
